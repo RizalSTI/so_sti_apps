@@ -1,4 +1,6 @@
+############################
 # Miscellaneous
+############################
 *.class
 *.log
 *.pyc
@@ -12,34 +14,99 @@
 .swiftpm/
 migrate_working_dir/
 
-# IntelliJ related
+############################
+# IntelliJ / Android Studio
+############################
 *.iml
 *.ipr
 *.iws
 .idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+############################
+# VS Code
+############################
+.vscode/
 
-# Flutter/Dart/Pub related
+############################
+# Flutter / Dart / Pub
+############################
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
 /build/
 /coverage/
+.packages
 
-# Symbolication related
+############################
+# Android (FULL IGNORE)
+############################
+android/
+android/**
+
+# Gradle
+.gradle/
+gradle-wrapper.jar
+local.properties
+key.properties
+
+# Android build outputs (extra safety)
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+############################
+# iOS (FULL IGNORE)
+############################
+ios/
+ios/**
+
+# CocoaPods
+Pods/
+.symlinks/
+Flutter/ephemeral/
+
+# Xcode user data
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+DerivedData/
+
+############################
+# Other Platforms (optional)
+############################
+web/
+macos/
+windows/
+linux/
+
+############################
+# Symbolication / Obfuscation
+############################
 app.*.symbols
-
-# Obfuscation related
 app.*.map.json
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+############################
+# Environment / Secrets
+############################
+.env
+.env.*
+env/.env*
+!env/.env.example
+*.jks
+*.keystore
+
+
+############################
+# Firebase (if used)
+############################
+google-services.json
+GoogleService-Info.plist
+
+############################
+# Optional: Lock file
+############################
+pubspec.lock
